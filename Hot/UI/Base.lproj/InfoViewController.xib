@@ -234,7 +234,7 @@
                                 </imageView>
                                 <textField horizontalHuggingPriority="251" verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="7Wl-A7-fA8">
                                     <rect key="frame" x="22" y="0.0" width="85" height="16"/>
-                                    <textFieldCell key="cell" lineBreakMode="clipping" title="Temperature:" id="2yb-dD-TBv">
+                                    <textFieldCell key="cell" lineBreakMode="clipping" title="Temperature Estimate:" id="2yb-dD-TBv">
                                         <font key="font" metaFont="system"/>
                                         <color key="textColor" name="secondaryLabelColor" catalog="System" colorSpace="catalog"/>
                                         <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
